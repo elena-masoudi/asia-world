@@ -33,7 +33,7 @@ html, body, [class*="css"], [data-testid="stAppViewContainer"] {
 [data-testid="stSidebar"] [data-testid="stRadio"] label { padding: 7px 10px; border-radius: 12px; }
 [data-testid="stSidebar"] [data-testid="stRadio"] label:hover { background: rgba(255,255,255,.13); }
 h1,h2,h3 { color: #104c57; }
-/* Entrance animation: every navigation change gives the new section a soft 3D turn */
+
 @keyframes pageFlipIn {
   0% { opacity:0; transform: perspective(1100px) rotateY(-9deg) translateY(18px) scale(.985); filter:blur(3px); }
   65% { opacity:1; transform: perspective(1100px) rotateY(2deg) translateY(-2px) scale(1.005); filter:blur(0); }
@@ -119,7 +119,6 @@ img { border-radius: 16px; }
 
 # -------------------- Helpers --------------------
 def hero(title, subtitle):
-    # Animated vocabulary chips change with the selected lesson section.
     keyword_sets = {
         "کره زمین": ["آسیا", "اقیانوس‌ها", "چرخش زمین", "نقشه"],
         "موقعیت": ["نیمکره شمالی", "اقیانوس آرام", "وسعت", "مرز طبیعی"],
@@ -283,7 +282,6 @@ elif page == "🏔️ ناهمواری‌های آسیا":
     with a: card("کوهستان‌ها","مانند هیمالیا و قراقروم.","🏔️")
     with b: card("فلات‌ها","مانند فلات ایران، آناتولی و تبت.","⛰️")
     with c: card("جلگه‌ها","زمین‌های هموار و کم‌ارتفاع، مانند جلگه سیبری غربی و جلگه بزرگ چین.","🌾")
-
 # -------------------- Rivers and lakes --------------------
 elif page == "🌊 رودها و دریاچه‌ها":
     hero("🌊 رودها و دریاچه‌های آسیا", "رودهای بزرگ، سرچشمه زندگی و کشاورزی")
@@ -383,7 +381,6 @@ elif page == "🖼️ گالری تصاویر":
         for col,item in zip((c1,c2),gallery[start:start+2]):
             with col:
                 image_block(item[0],item[1])
-
 # -------------------- Quiz --------------------
 elif page == "🧠 آزمون هوشمند":
     hero("🧠 آزمون دانسته‌های آسیا", "به پرسش‌ها پاسخ بده و نتیجه‌ات را ببین")
@@ -481,7 +478,7 @@ elif page == "📝 فعالیت‌های درس":
     <div class="sticker-cloud">
       <span>🌏</span><span>🧭</span><span>🦋</span><span>✨</span><span>🏝️</span><span>🌊</span><span>🌸</span>
     </div>
-    """, unsafe_allow_html=True)
+    """)
 
 # -------------------- Glossary --------------------
 elif page == "📚 واژه‌نامه و نکته‌ها":
@@ -503,4 +500,4 @@ elif page == "📚 واژه‌نامه و نکته‌ها":
     card("تنوع آب‌وهوا","گستردگی آسیا از شمال تا جنوب باعث تفاوت زیاد دما و بارش می‌شود.","🌦️")
 
 st.markdown("---")
-st.markdown("<div style='text-align:center;color:#64838a;padding:8px'>🌏 ساخته‌شده برای یادگیری تعاملی درس جغرافیای آسیا | نسخه آموزشی</div>", unsafe_allow_html=True)
+st.markdown("<div style='text-align:center;color:#64838a;padding:8px'>🌏 ساخته‌شده برای یادگیری تعاملی درس جغرافیای آسیا | نسخه آموزشی</div>", unsafe_allow_html=True)                
